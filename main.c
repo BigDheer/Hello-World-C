@@ -7,4 +7,4 @@ int main()
     printf("I am learning Git and GitHub!\n");
 
     return 0;
-}git 
+}
